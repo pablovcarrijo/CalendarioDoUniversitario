@@ -5,7 +5,7 @@ import { autorizarRoles } from "../Middlewares/permissionMiddleware.js";
 import {
     criarAtividadeController, getAtividadeController,
     putAtividadeController, deleteAtividadeController
-} from "../Controller/atividadesController.js";
+} from "../Controllers/atividadesController.js";
 
 const atividadeRoutes = express.Router();
 

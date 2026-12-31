@@ -8,7 +8,7 @@ import {
     postByIdMateriaController,
     deleteMateriaController,
     putMateriaController
-} from "../Controller/materiasController.js";
+} from "../Controllers/materiasController.js";
 
 const materiasRoutes = express.Router();
 
